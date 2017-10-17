@@ -1,6 +1,6 @@
 # Drawing a Bike
 
-When work from geometry parameters, start by ignoring the wheels completely.
+When working from geometry parameters, start by ignoring the wheels completely.
 
 ![Bike Frame Terms](https://www.geometrygeeks.bike/images/Geometry-Explainer-Image-v1-800px.png)
 
