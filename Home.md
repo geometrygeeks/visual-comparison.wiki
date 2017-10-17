@@ -6,7 +6,7 @@ The bicycle. Brilliant for sport and transit; but only if you are riding the rig
 
 Bob and I made [Geometry Geeks](https://geometrygeeks.bike) to allow easy comparison of bikes across brands and across cycling disciplines. And while Geometry Geeks' [data-table based approach](https://geometrygeeks.bike/compare/yeti-sb5-2017-m,santa-cruz-5010-2016-m,specialized-stumpjumper-fsr-650b-2016-m/) is good, a simple visualisation would be so much more intuitive.
 
-However, when we asked many people about a visual comparison, they told us that "yes!" this would be 'great to have', 'make bike geometry much more accessible', and 'the missing thing on Geometry Geeks'. They also made it _very_ clear that this would never be a paid-for feature that would generate enough revenue to pay for it's development.
+However, when we asked many people about a visual comparison, they told us that "yes!" this would be 'great to have', 'make bike geometry much more accessible', and 'the missing thing on Geometry Geeks'. They also made it _very_ clear that this would never be a paid-for feature that would generate enough revenue to pay for its development.
 
 If you're reading this, you can help make this. Please read on.
 
