@@ -2,7 +2,7 @@
 
 When working from geometry parameters, start by ignoring the wheels completely.
 
-![Bike Frame Terms](https://www.geometrygeeks.bike/images/Geometry-Explainer-Image-v1-800px.png)
+![Bike Frame Terms](https://www.geometrygeeks.bike/images/Geometry-Explainer-Tubes-v1.png)
 
 **Then compute points on the frame, in approximately this order:**
 
@@ -13,3 +13,5 @@ When working from geometry parameters, start by ignoring the wheels completely.
 1. Down tube top point
 1. Rear wheel center
 1. Front wheel center
+
+![Bike Frame Terms](https://www.geometrygeeks.bike/images/Geometry-Explainer-Image-v1-800px.png)
