@@ -30,7 +30,12 @@ If you're reading this, you can help. Please read on!
 
 ## How can you help?
 
-- Do you know JavaScript / The web? Please write some code?
-- Do you know Bikes and Geometry? - Please help explain the geometry to the people who can code.
-- Do you want to compare bike geometry? - Please raise an issue to tell us how to make this better?
+- Do you know Bikes and Geometry?
+    - Please help explain the geometry to the people who can code?
+    - Bob and I are making a start: [Drawing a Bike](https://github.com/geometrygeeks/visual-comparison/wiki/Drawing-a-Bike)
+- Do you want to compare bike geometry?
+    - Please [raise an issue](https://github.com/geometrygeeks/visual-comparison/issues) to tell us how to make this better?
+- Do you know JavaScript / The web?
+    - Please write some code, or make suggestions about the project?
+
 
