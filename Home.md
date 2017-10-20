@@ -10,9 +10,9 @@ When we asked many people about a visual comparison, they told us that *"yes!"* 
 
 However, they also made it _very_ clear that this would never be a paid-for feature that would ever generate enough revenue to pay for its development.
 
-We're creating this project, in the hope that there is enough need for an open source bike visualisation for the web (e.g. magazines, retailers, and Geometry Geeks) that we can bring together enough interested people to make this really great.
+We're creating this project, in the hope that there is enough need for an open source bike visualisation for the web (e.g. magazines, retailers, and Geometry Geeks) that we can bring together enough interested people to make something really great.
 
-This project is very much in it's infancy - we're still capturing requirements of what it should do.
+This project is very much in its infancy - we are still capturing requirements of what it should do.
 
 If you're reading this, you can help. Please read on!
 
