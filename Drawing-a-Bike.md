@@ -2,19 +2,30 @@
 
 When working from geometry parameters, start by ignoring the wheels completely.
 
+This diagram shows the key parts of a (road) bike frame.
+
 ![Bike Frame Terms](https://www.geometrygeeks.bike/images/Geometry-Explainer-Tubes-v1.png)
 
-**Then compute points on the frame, in approximately this order:**
+The geometry table for the bike will describe some of these measurements.
 
-1. Bottom bracket - The drawing's origin point.
+> Different manufacturers will provide different measurements.
+
+> Not all measurements will be available for every bike.
+
+![Key Bicycle Geometry Measurements](https://www.geometrygeeks.bike/images/Geometry-Explainer-Image-v1-800px.png)
+
+Which can be used to draw key points on the frame:
+
+![Bicycle Geometry Measurements, with key points for wireframe](http://geometrygeeks.bike/images/Geometry-Explainer-Image-v2.png)
+
+
+1. Bottom bracket (A) - The drawing's origin point.
     * For discussion ***X*** positive rightwards, ***Y*** positive {skywards|earthwards}?
     * ? Most geometry photos have the bike going forwards left-to-right
     * ? Positive UP for beginner accessibility, but positive DOWN will be required for visualisation?
-1. Stack/Reach point on head tube, if S&R available.
-1. Seat Tube top point, Top Tube/Seat Stays point
-1. Head Tube bottom point
-1. Down tube top point
-1. Rear wheel center
-1. Front wheel center
-
-![Bike Frame Terms](https://www.geometrygeeks.bike/images/Geometry-Explainer-Image-v1-800px.png)
+1. Stack/Reach point on head tube (K), if S&R available.
+1. Seat Tube top point (R), Top Tube/Seat Stays point (P)
+1. Head Tube bottom point (H)
+1. Down tube top point (I)
+1. Rear wheel center (B)
+1. Front wheel center (C)
