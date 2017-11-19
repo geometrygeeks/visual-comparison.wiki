@@ -18,6 +18,7 @@ Which can be used to draw key points on the frame:
 
 ![Bicycle Geometry Measurements, with key points for wireframe](http://geometrygeeks.bike/images/Geometry-Explainer-Image-v2.png)
 
+> For a fuller explanation of all these points, see: [Points on a Bike](https://github.com/geometrygeeks/visual-comparison/wiki/Points-on-a-Bike)
 
 1. Bottom bracket (A) - The drawing's origin point.
     * For discussion ***X*** positive rightwards, ***Y*** positive {skywards|earthwards}?
